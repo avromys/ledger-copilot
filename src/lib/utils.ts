@@ -1,0 +1,28 @@
+import { type ClassValue, clsx } from 'clsx';
+import { twMerge } from 'tailwind-merge';
+
+export function cn(...inputs: ClassValue[]) {
+  return twMerge(clsx(inputs));
+}
+
+export function formatMoney(cents: number, currency = 'USD'): string {
+  return new Intl.NumberFormat('en-US', { style: 'currency', currency }).format(cents / 100);
+}
+
+export function shortId(id: string, n = 6) {
+  return id.length > n * 2 + 1 ? `${id.slice(0, n)}…${id.slice(-n)}` : id;
+}
+
+export function parseDateRange(input: string | null): { from?: string; to?: string } {
+  if (!input) return {};
+  const [from, to] = input.split('..');
+  return { from, to };
+}
+
+export async function readJson<T>(res: Response): Promise<T> {
+  const data = await res.json();
+  if (!res.ok) throw new Error((data as { message?: string }).message ?? res.statusText);
+  return data as T;
+}
+
+export function nowIso(): string { return new Date().toISOString(); }
