@@ -1,0 +1,34 @@
+import { z } from 'zod';
+
+const schema = z.object({
+  NODE_ENV: z.enum(['development', 'test', 'production']).default('development'),
+  APP_NAME: z.string().default('ledger-copilot'),
+  NEXT_PUBLIC_APP_URL: z.string().url().default('http://localhost:3000'),
+
+  NEXT_PUBLIC_SUPABASE_URL: z.string().url(),
+  NEXT_PUBLIC_SUPABASE_ANON_KEY: z.string(),
+  SUPABASE_SERVICE_ROLE_KEY: z.string().optional(),
+  SUPABASE_JWT_SECRET: z.string().optional(),
+  DATABASE_URL: z.string().optional(),
+
+  ANTHROPIC_API_KEY: z.string(),
+  ANTHROPIC_MODEL: z.string().default('claude-3-5-sonnet-20241022'),
+  ANTHROPIC_HAIKU_MODEL: z.string().default('claude-3-5-haiku-20241022'),
+
+  OPENAI_API_KEY: z.string(),
+  EMBEDDING_MODEL: z.string().default('text-embedding-3-large'),
+  EMBEDDING_DIM: z.coerce.number().default(3072),
+
+  PII_KMS_KEY_ID: z.string().default('alias/ledger-pii'),
+  PII_REGION: z.string().default('us-east-1'),
+  PII_LOCAL_MASTER_KEY: z.string().optional(),
+
+  AUDIT_HMAC_SECRET: z.string().optional(),
+  AUDIT_RETENTION_DAYS: z.coerce.number().default(2555),
+
+  ENABLE_PII_REDACTION: z.coerce.boolean().default(true),
+  ENABLE_AUDIT_HMAC: z.coerce.boolean().default(true),
+});
+
+export const env = schema.parse(process.env);
+export type Env = z.infer<typeof schema>;
