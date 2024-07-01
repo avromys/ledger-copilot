@@ -1,0 +1,18 @@
+{
+  "buildCommand": "pnpm build",
+  "framework": "nextjs",
+  "regions": ["iad1"],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex" }
+      ]
+    }
+  ],
+  "crons": [
+    { "path": "/api/cron/audit-export", "schedule": "0 4 * * *" },
+    { "path": "/api/cron/soc2-evidence", "schedule": "0 5 * * 1" },
+    { "path": "/api/cron/embeddings-reindex", "schedule": "0 3 * * 6" }
+  ]
+}
