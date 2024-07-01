@@ -1,0 +1,34 @@
+# ledger-copilot
+
+> An AI co-pilot for fintech ledger ops. Built on Next.js + Supabase Postgres
+> with row-level security, Claude (tool use, structured outputs, streaming) and
+> a RAG layer over your policies, contracts and audit evidence.
+
+Treat this repo as a reference implementation of the patterns a SOC 2-friendly
+fintech needs to operate safely with LLMs:
+
+- **Postgres-first**: every model is a SQL migration with RLS. There is no
+  ORM-only state.
+- **Encryption at the column level**: PII is sealed with envelope encryption
+  before it lands in the database; redaction happens on the way out.
+- **Audit everything**: mutations are written to an append-only audit log;
+  Claude tool calls are logged in the same place.
+- **Structured outputs by default**: every Claude call that returns
+  business-grade data goes through a Zod schema.
+- **RAG with citations**: the retriever returns spans, not opaque blobs.
+
+## Quickstart
+
+```bash
+pnpm install
+cp .env.example .env.local
+pnpm supabase start
+pnpm db:migrate
+pnpm dev
+```
+
+Open http://localhost:3000.
+
+## License
+
+MIT.
