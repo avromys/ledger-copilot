@@ -1,0 +1,2 @@
+export const AUDIT_EVENT_TYPES = ['create','update','delete','read','tool_call','login','logout'] as const;
+export type AuditEventType = typeof AUDIT_EVENT_TYPES[number];
