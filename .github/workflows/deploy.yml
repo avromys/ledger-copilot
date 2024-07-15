@@ -1,0 +1,9 @@
+name: Deploy
+on:
+  push: { branches: [main] }
+jobs:
+  vercel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "deploy via Vercel Git integration"
