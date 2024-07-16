@@ -32,3 +32,4 @@ Open http://localhost:3000.
 ## License
 
 MIT.
+- wired the settings page (00006)
