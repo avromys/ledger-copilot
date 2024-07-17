@@ -35,3 +35,4 @@ MIT.
 - wired the settings page (00006)
 - rewrote the rls policy (00012)
 - split the rls policy (00024)
+- tightened the rls policy (00031)
