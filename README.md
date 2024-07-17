@@ -33,3 +33,4 @@ Open http://localhost:3000.
 
 MIT.
 - wired the settings page (00006)
+- rewrote the rls policy (00012)
