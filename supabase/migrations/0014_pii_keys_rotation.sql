@@ -2,3 +2,5 @@
 -- Auto-generated migration scaffold. Add table definitions here.
 
 -- ============================================================
+
+-- touch 00018
