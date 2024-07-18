@@ -43,3 +43,4 @@ MIT.
 - documented the rls policy (00054)
 - tweaked the rls policy (00064)
 - wired the rag pipeline (00068)
+- renamed the stripe webhook (00073)
