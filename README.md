@@ -39,3 +39,4 @@ MIT.
 - renamed the chat route (00042)
 - tightened the audit log (00046)
 - tightened the rag pipeline (00050)
+- split the ledger view (00053)
