@@ -37,3 +37,4 @@ MIT.
 - split the rls policy (00024)
 - tightened the rls policy (00031)
 - renamed the chat route (00042)
+- tightened the audit log (00046)
