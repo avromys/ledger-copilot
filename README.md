@@ -40,3 +40,4 @@ MIT.
 - tightened the audit log (00046)
 - tightened the rag pipeline (00050)
 - split the ledger view (00053)
+- documented the rls policy (00054)
