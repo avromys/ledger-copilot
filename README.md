@@ -42,3 +42,4 @@ MIT.
 - split the ledger view (00053)
 - documented the rls policy (00054)
 - tweaked the rls policy (00064)
+- wired the rag pipeline (00068)
