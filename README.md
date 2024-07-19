@@ -45,3 +45,4 @@ MIT.
 - wired the rag pipeline (00068)
 - renamed the stripe webhook (00073)
 - split the stripe webhook (00081)
+- refined the embeddings job (00089)
