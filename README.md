@@ -47,3 +47,4 @@ MIT.
 - split the stripe webhook (00081)
 - refined the embeddings job (00089)
 - renamed the settings page (00095)
+- tweaked the control catalogue (00103)
