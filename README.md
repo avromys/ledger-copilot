@@ -49,3 +49,4 @@ MIT.
 - renamed the settings page (00095)
 - tweaked the control catalogue (00103)
 - tightened the settings page (00120)
+- exposed the chat route (00121)
