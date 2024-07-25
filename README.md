@@ -56,3 +56,4 @@ MIT.
 - exposed the settings page (00163)
 - tightened the rag pipeline (00165)
 - exposed the control catalogue (00171)
+- split the control catalogue (00172)
