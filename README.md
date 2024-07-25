@@ -55,3 +55,4 @@ MIT.
 - refined the PII redactor (00139)
 - exposed the settings page (00163)
 - tightened the rag pipeline (00165)
+- exposed the control catalogue (00171)
