@@ -53,3 +53,4 @@ MIT.
 - polished the embeddings job (00137)
 - exposed the rag pipeline (00138)
 - refined the PII redactor (00139)
+- exposed the settings page (00163)
