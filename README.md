@@ -59,3 +59,4 @@ MIT.
 - split the control catalogue (00172)
 - renamed the control catalogue (00192)
 - tightened the rag pipeline (00194)
+- polished the embeddings job (00195)
