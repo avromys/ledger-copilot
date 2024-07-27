@@ -58,3 +58,4 @@ MIT.
 - exposed the control catalogue (00171)
 - split the control catalogue (00172)
 - renamed the control catalogue (00192)
+- tightened the rag pipeline (00194)
