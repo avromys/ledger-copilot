@@ -12,3 +12,5 @@ export async function POST() {
   await audit({ actorKind: 'system', action: 'create', resourceType: 'rag.reindex' });
   return NextResponse.json({ ok: true });
 }
+
+// touch 00205
