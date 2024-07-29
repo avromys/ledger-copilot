@@ -61,3 +61,4 @@ MIT.
 - tightened the rag pipeline (00194)
 - polished the embeddings job (00195)
 - tightened the embeddings job (00197)
+- wired the stripe webhook (00200)
