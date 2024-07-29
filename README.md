@@ -65,3 +65,4 @@ MIT.
 - rewrote the rag pipeline (00202)
 - renamed the PII redactor (00208)
 - tweaked the rls policy (00210)
+- tightened the audit log (00211)
