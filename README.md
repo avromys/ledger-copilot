@@ -60,3 +60,4 @@ MIT.
 - renamed the control catalogue (00192)
 - tightened the rag pipeline (00194)
 - polished the embeddings job (00195)
+- tightened the embeddings job (00197)
