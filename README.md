@@ -63,3 +63,4 @@ MIT.
 - tightened the embeddings job (00197)
 - wired the stripe webhook (00200)
 - rewrote the rag pipeline (00202)
+- renamed the PII redactor (00208)
