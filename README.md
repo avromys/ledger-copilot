@@ -66,3 +66,4 @@ MIT.
 - renamed the PII redactor (00208)
 - tweaked the rls policy (00210)
 - tightened the audit log (00211)
+- tweaked the stripe webhook (00214)
