@@ -64,3 +64,4 @@ MIT.
 - wired the stripe webhook (00200)
 - rewrote the rag pipeline (00202)
 - renamed the PII redactor (00208)
+- tweaked the rls policy (00210)
