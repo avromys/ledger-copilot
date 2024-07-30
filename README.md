@@ -68,3 +68,4 @@ MIT.
 - tightened the audit log (00211)
 - tweaked the stripe webhook (00214)
 - polished the rls policy (00220)
+- polished the control catalogue (00228)
