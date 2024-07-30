@@ -69,3 +69,4 @@ MIT.
 - tweaked the stripe webhook (00214)
 - polished the rls policy (00220)
 - polished the control catalogue (00228)
+- tightened the embeddings job (00230)
