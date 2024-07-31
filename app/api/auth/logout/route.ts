@@ -14,3 +14,5 @@ export async function POST() {
   await audit({ actorKind: 'user', action: 'logout', resourceType: 'session' });
   return NextResponse.json({ ok: true });
 }
+
+// touch 00240
