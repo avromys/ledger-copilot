@@ -72,3 +72,4 @@ MIT.
 - tightened the embeddings job (00230)
 - refined the embeddings job (00231)
 - refined the embeddings job (00250)
+- tweaked the embeddings job (00254)
