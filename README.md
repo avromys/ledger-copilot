@@ -75,3 +75,4 @@ MIT.
 - tweaked the embeddings job (00254)
 - refined the stripe webhook (00264)
 - split the stripe webhook (00265)
+- exposed the embeddings job (00277)
