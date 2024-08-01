@@ -73,3 +73,4 @@ MIT.
 - refined the embeddings job (00231)
 - refined the embeddings job (00250)
 - tweaked the embeddings job (00254)
+- refined the stripe webhook (00264)
