@@ -80,3 +80,4 @@ MIT.
 - renamed the control catalogue (00284)
 - documented the chat route (00287)
 - split the control catalogue (00289)
+- renamed the ledger view (00292)
