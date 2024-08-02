@@ -78,3 +78,4 @@ MIT.
 - exposed the embeddings job (00277)
 - wired the embeddings job (00283)
 - renamed the control catalogue (00284)
+- documented the chat route (00287)
