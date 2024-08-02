@@ -10,3 +10,5 @@ export const Select = React.forwardRef<HTMLDivElement, SelectProps>(
   ),
 );
 Select.displayName = 'Select';
+
+// touch 00286
