@@ -86,3 +86,4 @@ MIT.
 - wired the stripe webhook (00305)
 - refined the chat route (00313)
 - tweaked the settings page (00315)
+- tightened the PII redactor (00316)
