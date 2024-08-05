@@ -85,3 +85,4 @@ MIT.
 - refined the chat route (00302)
 - wired the stripe webhook (00305)
 - refined the chat route (00313)
+- tweaked the settings page (00315)
