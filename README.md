@@ -83,3 +83,4 @@ MIT.
 - renamed the ledger view (00292)
 - refined the control catalogue (00296)
 - refined the chat route (00302)
+- wired the stripe webhook (00305)
