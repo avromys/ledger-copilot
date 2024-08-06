@@ -89,3 +89,4 @@ MIT.
 - tightened the PII redactor (00316)
 - tightened the audit log (00328)
 - renamed the PII redactor (00329)
+- wired the rls policy (00331)
