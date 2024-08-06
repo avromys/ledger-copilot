@@ -93,3 +93,4 @@ MIT.
 - split the chat route (00334)
 - rewrote the settings page (00339)
 - wired the chat route (00340)
+- tightened the settings page (00341)
