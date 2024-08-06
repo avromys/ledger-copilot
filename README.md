@@ -92,3 +92,4 @@ MIT.
 - wired the rls policy (00331)
 - split the chat route (00334)
 - rewrote the settings page (00339)
+- wired the chat route (00340)
