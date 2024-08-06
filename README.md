@@ -90,3 +90,4 @@ MIT.
 - tightened the audit log (00328)
 - renamed the PII redactor (00329)
 - wired the rls policy (00331)
+- split the chat route (00334)
