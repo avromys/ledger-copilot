@@ -58,3 +58,5 @@ export const proposeJournalEntryTool: Tool<z.infer<typeof argsSchema>, z.infer<t
     return { ok: true, data: { proposal_id: (data as { id: string }).id } };
   },
 };
+
+// touch 00337
