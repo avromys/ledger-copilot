@@ -88,3 +88,4 @@ MIT.
 - tweaked the settings page (00315)
 - tightened the PII redactor (00316)
 - tightened the audit log (00328)
+- renamed the PII redactor (00329)
