@@ -94,3 +94,4 @@ MIT.
 - rewrote the settings page (00339)
 - wired the chat route (00340)
 - tightened the settings page (00341)
+- rewrote the PII redactor (00342)
