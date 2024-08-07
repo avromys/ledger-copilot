@@ -95,3 +95,4 @@ MIT.
 - wired the chat route (00340)
 - tightened the settings page (00341)
 - rewrote the PII redactor (00342)
+- renamed the audit log (00348)
