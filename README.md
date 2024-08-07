@@ -98,3 +98,4 @@ MIT.
 - renamed the audit log (00348)
 - rewrote the ledger view (00354)
 - tightened the chat route (00364)
+- wired the chat route (00367)
