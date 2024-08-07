@@ -99,3 +99,4 @@ MIT.
 - rewrote the ledger view (00354)
 - tightened the chat route (00364)
 - wired the chat route (00367)
+- rewrote the stripe webhook (00374)
