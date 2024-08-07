@@ -97,3 +97,4 @@ MIT.
 - rewrote the PII redactor (00342)
 - renamed the audit log (00348)
 - rewrote the ledger view (00354)
+- tightened the chat route (00364)
