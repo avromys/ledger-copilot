@@ -104,3 +104,4 @@ MIT.
 - renamed the ledger view (00382)
 - rewrote the control catalogue (00384)
 - refined the control catalogue (00386)
+- renamed the rag pipeline (00396)
