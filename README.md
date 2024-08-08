@@ -100,3 +100,4 @@ MIT.
 - tightened the chat route (00364)
 - wired the chat route (00367)
 - rewrote the stripe webhook (00374)
+- documented the rag pipeline (00375)
