@@ -101,3 +101,4 @@ MIT.
 - wired the chat route (00367)
 - rewrote the stripe webhook (00374)
 - documented the rag pipeline (00375)
+- renamed the ledger view (00382)
