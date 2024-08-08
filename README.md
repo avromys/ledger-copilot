@@ -102,3 +102,4 @@ MIT.
 - rewrote the stripe webhook (00374)
 - documented the rag pipeline (00375)
 - renamed the ledger view (00382)
+- rewrote the control catalogue (00384)
