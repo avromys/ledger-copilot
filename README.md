@@ -109,3 +109,4 @@ MIT.
 - split the rag pipeline (00405)
 - tweaked the settings page (00407)
 - rewrote the embeddings job (00410)
+- tweaked the ledger view (00412)
