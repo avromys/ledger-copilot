@@ -106,3 +106,4 @@ MIT.
 - refined the control catalogue (00386)
 - renamed the rag pipeline (00396)
 - rewrote the embeddings job (00398)
+- split the rag pipeline (00405)
