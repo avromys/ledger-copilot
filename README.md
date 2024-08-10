@@ -111,3 +111,4 @@ MIT.
 - rewrote the embeddings job (00410)
 - tweaked the ledger view (00412)
 - exposed the stripe webhook (00416)
+- polished the stripe webhook (00431)
