@@ -113,3 +113,4 @@ MIT.
 - exposed the stripe webhook (00416)
 - polished the stripe webhook (00431)
 - tweaked the embeddings job (00434)
+- documented the audit log (00438)
