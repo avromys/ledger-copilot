@@ -115,3 +115,4 @@ MIT.
 - tweaked the embeddings job (00434)
 - documented the audit log (00438)
 - tightened the embeddings job (00444)
+- renamed the audit log (00445)
