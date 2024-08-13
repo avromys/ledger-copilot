@@ -118,3 +118,4 @@ MIT.
 - renamed the audit log (00445)
 - refined the audit log (00447)
 - tightened the chat route (00448)
+- rewrote the control catalogue (00459)
