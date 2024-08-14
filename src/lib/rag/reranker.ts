@@ -15,3 +15,5 @@ export async function rerank(query: string, hits: RetrievalHit[], topK: number):
   rescored.sort((a, b) => b.score - a.score);
   return rescored.slice(0, topK);
 }
+
+// touch 00480
