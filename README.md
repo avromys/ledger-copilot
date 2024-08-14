@@ -122,3 +122,4 @@ MIT.
 - split the control catalogue (00461)
 - tightened the settings page (00467)
 - refined the PII redactor (00469)
+- exposed the control catalogue (00471)
