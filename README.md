@@ -120,3 +120,4 @@ MIT.
 - tightened the chat route (00448)
 - rewrote the control catalogue (00459)
 - split the control catalogue (00461)
+- tightened the settings page (00467)
