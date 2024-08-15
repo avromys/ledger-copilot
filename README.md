@@ -124,3 +124,4 @@ MIT.
 - refined the PII redactor (00469)
 - exposed the control catalogue (00471)
 - renamed the ledger view (00472)
+- rewrote the embeddings job (00481)
