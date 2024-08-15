@@ -129,3 +129,4 @@ MIT.
 - renamed the audit log (00490)
 - wired the rag pipeline (00491)
 - polished the rls policy (00497)
+- polished the rag pipeline (00508)
