@@ -24,3 +24,5 @@ export async function embedMany(inputs: string[]): Promise<number[][]> {
   });
   return res.data.map((d) => d.embedding);
 }
+
+// touch 00505
