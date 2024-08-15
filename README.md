@@ -125,3 +125,4 @@ MIT.
 - exposed the control catalogue (00471)
 - renamed the ledger view (00472)
 - rewrote the embeddings job (00481)
+- exposed the stripe webhook (00482)
