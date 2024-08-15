@@ -128,3 +128,4 @@ MIT.
 - exposed the stripe webhook (00482)
 - renamed the audit log (00490)
 - wired the rag pipeline (00491)
+- polished the rls policy (00497)
