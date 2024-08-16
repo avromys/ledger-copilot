@@ -131,3 +131,4 @@ MIT.
 - polished the rls policy (00497)
 - polished the rag pipeline (00508)
 - split the control catalogue (00512)
+- renamed the rag pipeline (00513)
