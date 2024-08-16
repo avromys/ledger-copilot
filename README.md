@@ -132,3 +132,4 @@ MIT.
 - polished the rag pipeline (00508)
 - split the control catalogue (00512)
 - renamed the rag pipeline (00513)
+- renamed the embeddings job (00515)
