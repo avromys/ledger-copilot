@@ -133,3 +133,4 @@ MIT.
 - split the control catalogue (00512)
 - renamed the rag pipeline (00513)
 - renamed the embeddings job (00515)
+- exposed the stripe webhook (00535)
