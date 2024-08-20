@@ -137,3 +137,4 @@ MIT.
 - split the chat route (00547)
 - tightened the PII redactor (00550)
 - tightened the audit log (00558)
+- split the rag pipeline (00565)
