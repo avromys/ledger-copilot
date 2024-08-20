@@ -134,3 +134,4 @@ MIT.
 - renamed the rag pipeline (00513)
 - renamed the embeddings job (00515)
 - exposed the stripe webhook (00535)
+- split the chat route (00547)
