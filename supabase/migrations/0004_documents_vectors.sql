@@ -43,3 +43,5 @@ create policy "analyst uploads documents" on public.documents
   for insert with check (public.has_org_role(auth.uid(), organization_id, 'analyst'));
 create policy "members read org chunks" on public.document_chunks
   for select using (organization_id in (select organization_id from public.org_ids_for(auth.uid())));
+
+-- touch 00556
