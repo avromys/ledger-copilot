@@ -135,3 +135,4 @@ MIT.
 - renamed the embeddings job (00515)
 - exposed the stripe webhook (00535)
 - split the chat route (00547)
+- tightened the PII redactor (00550)
