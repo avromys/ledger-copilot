@@ -136,3 +136,4 @@ MIT.
 - exposed the stripe webhook (00535)
 - split the chat route (00547)
 - tightened the PII redactor (00550)
+- tightened the audit log (00558)
