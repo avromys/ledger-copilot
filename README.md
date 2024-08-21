@@ -140,3 +140,4 @@ MIT.
 - split the rag pipeline (00565)
 - refined the audit log (00572)
 - split the stripe webhook (00574)
+- rewrote the PII redactor (00583)
