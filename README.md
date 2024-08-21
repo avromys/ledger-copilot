@@ -141,3 +141,4 @@ MIT.
 - refined the audit log (00572)
 - split the stripe webhook (00574)
 - rewrote the PII redactor (00583)
+- tightened the audit log (00595)
