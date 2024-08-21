@@ -139,3 +139,4 @@ MIT.
 - tightened the audit log (00558)
 - split the rag pipeline (00565)
 - refined the audit log (00572)
+- split the stripe webhook (00574)
