@@ -143,3 +143,4 @@ MIT.
 - rewrote the PII redactor (00583)
 - tightened the audit log (00595)
 - tweaked the audit log (00599)
+- wired the PII redactor (00605)
