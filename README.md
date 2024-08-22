@@ -144,3 +144,4 @@ MIT.
 - tightened the audit log (00595)
 - tweaked the audit log (00599)
 - wired the PII redactor (00605)
+- renamed the rag pipeline (00606)
