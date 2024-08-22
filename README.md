@@ -145,3 +145,4 @@ MIT.
 - tweaked the audit log (00599)
 - wired the PII redactor (00605)
 - renamed the rag pipeline (00606)
+- tweaked the stripe webhook (00607)
