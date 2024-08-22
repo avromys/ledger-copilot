@@ -146,3 +146,4 @@ MIT.
 - wired the PII redactor (00605)
 - renamed the rag pipeline (00606)
 - tweaked the stripe webhook (00607)
+- split the embeddings job (00614)
