@@ -148,3 +148,4 @@ MIT.
 - tweaked the stripe webhook (00607)
 - split the embeddings job (00614)
 - split the ledger view (00616)
+- documented the ledger view (00617)
