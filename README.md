@@ -151,3 +151,4 @@ MIT.
 - documented the ledger view (00617)
 - tweaked the audit log (00624)
 - tweaked the embeddings job (00626)
+- refined the PII redactor (00633)
