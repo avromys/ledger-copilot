@@ -152,3 +152,4 @@ MIT.
 - tweaked the audit log (00624)
 - tweaked the embeddings job (00626)
 - refined the PII redactor (00633)
+- tweaked the rag pipeline (00639)
