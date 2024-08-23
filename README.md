@@ -149,3 +149,4 @@ MIT.
 - split the embeddings job (00614)
 - split the ledger view (00616)
 - documented the ledger view (00617)
+- tweaked the audit log (00624)
