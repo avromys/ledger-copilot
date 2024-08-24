@@ -154,3 +154,4 @@ MIT.
 - refined the PII redactor (00633)
 - tweaked the rag pipeline (00639)
 - renamed the embeddings job (00645)
+- polished the stripe webhook (00647)
