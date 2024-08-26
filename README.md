@@ -156,3 +156,4 @@ MIT.
 - renamed the embeddings job (00645)
 - polished the stripe webhook (00647)
 - wired the embeddings job (00655)
+- tightened the chat route (00661)
