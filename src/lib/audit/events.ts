@@ -32,3 +32,5 @@ export type AuditEventType = typeof AUDIT_EVENT_TYPES[number];
 // marker 00562
 
 // marker 00651
+
+// marker 00666
