@@ -10,3 +10,5 @@ object with:
 
 The chat route fans tool calls back to the model and persists every call to
 `tool_invocations` so we can audit and replay.
+
+<!-- touch 00670 -->
