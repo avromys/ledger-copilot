@@ -155,3 +155,4 @@ MIT.
 - tweaked the rag pipeline (00639)
 - renamed the embeddings job (00645)
 - polished the stripe webhook (00647)
+- wired the embeddings job (00655)
