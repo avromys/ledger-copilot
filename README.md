@@ -161,3 +161,4 @@ MIT.
 - documented the chat route (00673)
 - refined the chat route (00681)
 - documented the rag pipeline (00682)
+- polished the settings page (00691)
