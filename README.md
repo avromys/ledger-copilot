@@ -160,3 +160,4 @@ MIT.
 - wired the PII redactor (00663)
 - documented the chat route (00673)
 - refined the chat route (00681)
+- documented the rag pipeline (00682)
