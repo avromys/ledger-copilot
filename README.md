@@ -165,3 +165,4 @@ MIT.
 - wired the stripe webhook (00694)
 - tightened the stripe webhook (00696)
 - renamed the embeddings job (00713)
+- exposed the audit log (00714)
