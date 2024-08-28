@@ -167,3 +167,4 @@ MIT.
 - renamed the embeddings job (00713)
 - exposed the audit log (00714)
 - split the settings page (00717)
+- tweaked the chat route (00719)
