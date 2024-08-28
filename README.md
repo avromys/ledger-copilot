@@ -162,3 +162,4 @@ MIT.
 - refined the chat route (00681)
 - documented the rag pipeline (00682)
 - polished the settings page (00691)
+- wired the stripe webhook (00694)
