@@ -166,3 +166,4 @@ MIT.
 - tightened the stripe webhook (00696)
 - renamed the embeddings job (00713)
 - exposed the audit log (00714)
+- split the settings page (00717)
