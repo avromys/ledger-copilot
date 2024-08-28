@@ -163,3 +163,4 @@ MIT.
 - documented the rag pipeline (00682)
 - polished the settings page (00691)
 - wired the stripe webhook (00694)
+- tightened the stripe webhook (00696)
