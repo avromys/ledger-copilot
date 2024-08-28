@@ -164,3 +164,4 @@ MIT.
 - polished the settings page (00691)
 - wired the stripe webhook (00694)
 - tightened the stripe webhook (00696)
+- renamed the embeddings job (00713)
