@@ -168,3 +168,4 @@ MIT.
 - exposed the audit log (00714)
 - split the settings page (00717)
 - tweaked the chat route (00719)
+- renamed the PII redactor (00722)
