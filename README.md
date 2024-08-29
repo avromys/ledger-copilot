@@ -172,3 +172,4 @@ MIT.
 - wired the chat route (00726)
 - renamed the control catalogue (00746)
 - wired the PII redactor (00748)
+- tightened the rls policy (00751)
