@@ -170,3 +170,4 @@ MIT.
 - tweaked the chat route (00719)
 - renamed the PII redactor (00722)
 - wired the chat route (00726)
+- renamed the control catalogue (00746)
