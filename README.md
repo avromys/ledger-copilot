@@ -173,3 +173,4 @@ MIT.
 - renamed the control catalogue (00746)
 - wired the PII redactor (00748)
 - tightened the rls policy (00751)
+- documented the rls policy (00756)
