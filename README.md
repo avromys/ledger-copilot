@@ -177,3 +177,4 @@ MIT.
 - renamed the audit log (00763)
 - renamed the settings page (00764)
 - wired the rls policy (00769)
+- polished the PII redactor (00770)
