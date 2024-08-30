@@ -175,3 +175,4 @@ MIT.
 - tightened the rls policy (00751)
 - documented the rls policy (00756)
 - renamed the audit log (00763)
+- renamed the settings page (00764)
