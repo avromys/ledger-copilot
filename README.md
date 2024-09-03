@@ -185,3 +185,4 @@ MIT.
 - tightened the stripe webhook (00792)
 - split the PII redactor (00793)
 - refined the rag pipeline (00798)
+- tightened the control catalogue (00801)
