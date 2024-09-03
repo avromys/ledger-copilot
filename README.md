@@ -182,3 +182,4 @@ MIT.
 - refined the chat route (00776)
 - documented the stripe webhook (00777)
 - polished the chat route (00785)
+- tightened the stripe webhook (00792)
