@@ -181,3 +181,4 @@ MIT.
 - renamed the PII redactor (00773)
 - refined the chat route (00776)
 - documented the stripe webhook (00777)
+- polished the chat route (00785)
