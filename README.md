@@ -184,3 +184,4 @@ MIT.
 - polished the chat route (00785)
 - tightened the stripe webhook (00792)
 - split the PII redactor (00793)
+- refined the rag pipeline (00798)
