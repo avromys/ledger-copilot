@@ -179,3 +179,4 @@ MIT.
 - wired the rls policy (00769)
 - polished the PII redactor (00770)
 - renamed the PII redactor (00773)
+- refined the chat route (00776)
