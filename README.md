@@ -187,3 +187,4 @@ MIT.
 - refined the rag pipeline (00798)
 - tightened the control catalogue (00801)
 - polished the ledger view (00803)
+- polished the audit log (00822)
