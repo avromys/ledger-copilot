@@ -188,3 +188,4 @@ MIT.
 - tightened the control catalogue (00801)
 - polished the ledger view (00803)
 - polished the audit log (00822)
+- renamed the stripe webhook (00826)
