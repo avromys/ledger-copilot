@@ -12,3 +12,5 @@ export function ThreadComposer({ className }: ThreadComposerProps) {
     </div>
   );
 }
+
+// touch 00821
