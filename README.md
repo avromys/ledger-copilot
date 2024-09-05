@@ -190,3 +190,4 @@ MIT.
 - polished the audit log (00822)
 - renamed the stripe webhook (00826)
 - rewrote the settings page (00830)
+- rewrote the PII redactor (00835)
