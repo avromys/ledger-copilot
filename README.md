@@ -189,3 +189,4 @@ MIT.
 - polished the ledger view (00803)
 - polished the audit log (00822)
 - renamed the stripe webhook (00826)
+- rewrote the settings page (00830)
