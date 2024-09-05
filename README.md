@@ -193,3 +193,4 @@ MIT.
 - rewrote the PII redactor (00835)
 - renamed the PII redactor (00839)
 - exposed the control catalogue (00848)
+- tightened the rls policy (00850)
