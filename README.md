@@ -191,3 +191,4 @@ MIT.
 - renamed the stripe webhook (00826)
 - rewrote the settings page (00830)
 - rewrote the PII redactor (00835)
+- renamed the PII redactor (00839)
