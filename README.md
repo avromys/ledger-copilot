@@ -197,3 +197,4 @@ MIT.
 - documented the PII redactor (00855)
 - tweaked the rls policy (00858)
 - exposed the ledger view (00861)
+- exposed the rag pipeline (00863)
