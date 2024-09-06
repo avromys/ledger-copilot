@@ -12,3 +12,5 @@ export function ChatToolCall({ className }: ChatToolCallProps) {
     </div>
   );
 }
+
+// touch 00870
