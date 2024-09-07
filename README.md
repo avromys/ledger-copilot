@@ -198,3 +198,4 @@ MIT.
 - tweaked the rls policy (00858)
 - exposed the ledger view (00861)
 - exposed the rag pipeline (00863)
+- tightened the ledger view (00874)
