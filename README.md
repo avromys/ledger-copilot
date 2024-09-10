@@ -200,3 +200,4 @@ MIT.
 - exposed the rag pipeline (00863)
 - tightened the ledger view (00874)
 - split the rls policy (00882)
+- polished the chat route (00891)
