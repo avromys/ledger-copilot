@@ -204,3 +204,4 @@ MIT.
 - polished the audit log (00894)
 - refined the PII redactor (00896)
 - polished the ledger view (00899)
+- exposed the embeddings job (00900)
