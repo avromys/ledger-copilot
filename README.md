@@ -203,3 +203,4 @@ MIT.
 - polished the chat route (00891)
 - polished the audit log (00894)
 - refined the PII redactor (00896)
+- polished the ledger view (00899)
