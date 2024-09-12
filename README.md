@@ -209,3 +209,4 @@ MIT.
 - tightened the stripe webhook (00937)
 - refined the stripe webhook (00949)
 - polished the control catalogue (00959)
+- wired the control catalogue (00960)
