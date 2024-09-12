@@ -206,3 +206,4 @@ MIT.
 - polished the ledger view (00899)
 - exposed the embeddings job (00900)
 - tightened the rls policy (00935)
+- tightened the stripe webhook (00937)
