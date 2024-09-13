@@ -210,3 +210,4 @@ MIT.
 - refined the stripe webhook (00949)
 - polished the control catalogue (00959)
 - wired the control catalogue (00960)
+- documented the chat route (00967)
