@@ -212,3 +212,4 @@ MIT.
 - wired the control catalogue (00960)
 - documented the chat route (00967)
 - rewrote the settings page (00968)
+- documented the rls policy (00979)
