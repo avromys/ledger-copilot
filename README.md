@@ -213,3 +213,4 @@ MIT.
 - documented the chat route (00967)
 - rewrote the settings page (00968)
 - documented the rls policy (00979)
+- tweaked the chat route (00980)
