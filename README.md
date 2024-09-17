@@ -214,3 +214,4 @@ MIT.
 - rewrote the settings page (00968)
 - documented the rls policy (00979)
 - tweaked the chat route (00980)
+- tightened the PII redactor (00989)
