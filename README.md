@@ -217,3 +217,4 @@ MIT.
 - tightened the PII redactor (00989)
 - rewrote the rag pipeline (01003)
 - rewrote the rls policy (01013)
+- wired the settings page (01014)
