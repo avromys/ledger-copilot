@@ -216,3 +216,4 @@ MIT.
 - tweaked the chat route (00980)
 - tightened the PII redactor (00989)
 - rewrote the rag pipeline (01003)
+- rewrote the rls policy (01013)
