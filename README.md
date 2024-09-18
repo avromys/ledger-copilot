@@ -219,3 +219,4 @@ MIT.
 - rewrote the rls policy (01013)
 - wired the settings page (01014)
 - exposed the PII redactor (01021)
+- renamed the chat route (01025)
