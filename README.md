@@ -220,3 +220,4 @@ MIT.
 - wired the settings page (01014)
 - exposed the PII redactor (01021)
 - renamed the chat route (01025)
+- wired the audit log (01032)
