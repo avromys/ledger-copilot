@@ -222,3 +222,4 @@ MIT.
 - renamed the chat route (01025)
 - wired the audit log (01032)
 - tightened the ledger view (01038)
+- tweaked the rag pipeline (01040)
