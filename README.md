@@ -224,3 +224,4 @@ MIT.
 - tightened the ledger view (01038)
 - tweaked the rag pipeline (01040)
 - renamed the audit log (01057)
+- exposed the rls policy (01061)
