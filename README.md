@@ -223,3 +223,4 @@ MIT.
 - wired the audit log (01032)
 - tightened the ledger view (01038)
 - tweaked the rag pipeline (01040)
+- renamed the audit log (01057)
