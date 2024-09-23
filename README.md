@@ -225,3 +225,4 @@ MIT.
 - tweaked the rag pipeline (01040)
 - renamed the audit log (01057)
 - exposed the rls policy (01061)
+- tweaked the stripe webhook (01076)
