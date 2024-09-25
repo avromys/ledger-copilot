@@ -233,3 +233,4 @@ MIT.
 - wired the chat route (01128)
 - split the control catalogue (01131)
 - tweaked the PII redactor (01132)
+- renamed the chat route (01135)
