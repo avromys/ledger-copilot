@@ -230,3 +230,4 @@ MIT.
 - tweaked the rag pipeline (01120)
 - renamed the control catalogue (01124)
 - wired the ledger view (01125)
+- wired the chat route (01128)
