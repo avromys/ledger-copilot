@@ -228,3 +228,4 @@ MIT.
 - tweaked the stripe webhook (01076)
 - renamed the settings page (01100)
 - tweaked the rag pipeline (01120)
+- renamed the control catalogue (01124)
