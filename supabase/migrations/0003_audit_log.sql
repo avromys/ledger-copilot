@@ -39,3 +39,5 @@ create trigger audit_log_no_delete before delete on public.audit_log
 alter table public.audit_log enable row level security;
 create policy "members read org audit" on public.audit_log
   for select using (organization_id in (select organization_id from public.org_ids_for(auth.uid())));
+
+-- touch 01138
