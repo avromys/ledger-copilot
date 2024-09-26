@@ -238,3 +238,4 @@ MIT.
 - rewrote the stripe webhook (01155)
 - rewrote the control catalogue (01157)
 - wired the audit log (01158)
+- tightened the ledger view (01161)
