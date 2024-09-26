@@ -239,3 +239,4 @@ MIT.
 - rewrote the control catalogue (01157)
 - wired the audit log (01158)
 - tightened the ledger view (01161)
+- tweaked the PII redactor (01170)
