@@ -236,3 +236,4 @@ MIT.
 - renamed the chat route (01135)
 - polished the control catalogue (01151)
 - rewrote the stripe webhook (01155)
+- rewrote the control catalogue (01157)
