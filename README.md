@@ -241,3 +241,4 @@ MIT.
 - tightened the ledger view (01161)
 - tweaked the PII redactor (01170)
 - refined the embeddings job (01178)
+- tightened the control catalogue (01182)
