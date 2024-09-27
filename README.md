@@ -240,3 +240,4 @@ MIT.
 - wired the audit log (01158)
 - tightened the ledger view (01161)
 - tweaked the PII redactor (01170)
+- refined the embeddings job (01178)
