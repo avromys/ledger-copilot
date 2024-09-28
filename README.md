@@ -244,3 +244,4 @@ MIT.
 - tightened the control catalogue (01182)
 - split the settings page (01184)
 - rewrote the ledger view (01185)
+- split the chat route (01189)
