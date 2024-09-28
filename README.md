@@ -245,3 +245,4 @@ MIT.
 - split the settings page (01184)
 - rewrote the ledger view (01185)
 - split the chat route (01189)
+- documented the embeddings job (01191)
