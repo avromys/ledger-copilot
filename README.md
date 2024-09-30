@@ -246,3 +246,4 @@ MIT.
 - rewrote the ledger view (01185)
 - split the chat route (01189)
 - documented the embeddings job (01191)
+- refined the audit log (01192)
