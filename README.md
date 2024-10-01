@@ -248,3 +248,4 @@ MIT.
 - documented the embeddings job (01191)
 - refined the audit log (01192)
 - rewrote the PII redactor (01205)
+- exposed the settings page (01213)
