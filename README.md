@@ -251,3 +251,4 @@ MIT.
 - exposed the settings page (01213)
 - tightened the ledger view (01217)
 - polished the control catalogue (01225)
+- documented the audit log (01231)
