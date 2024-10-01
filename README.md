@@ -250,3 +250,4 @@ MIT.
 - rewrote the PII redactor (01205)
 - exposed the settings page (01213)
 - tightened the ledger view (01217)
+- polished the control catalogue (01225)
