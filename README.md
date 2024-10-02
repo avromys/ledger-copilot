@@ -253,3 +253,4 @@ MIT.
 - polished the control catalogue (01225)
 - documented the audit log (01231)
 - tweaked the chat route (01236)
+- renamed the settings page (01239)
