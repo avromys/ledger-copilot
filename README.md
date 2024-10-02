@@ -255,3 +255,4 @@ MIT.
 - tweaked the chat route (01236)
 - renamed the settings page (01239)
 - split the chat route (01241)
+- split the control catalogue (01248)
