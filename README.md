@@ -262,3 +262,4 @@ MIT.
 - renamed the audit log (01272)
 - rewrote the ledger view (01273)
 - polished the stripe webhook (01281)
+- renamed the stripe webhook (01282)
