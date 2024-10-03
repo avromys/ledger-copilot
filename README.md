@@ -259,3 +259,4 @@ MIT.
 - renamed the stripe webhook (01252)
 - exposed the chat route (01257)
 - tightened the chat route (01264)
+- renamed the audit log (01272)
