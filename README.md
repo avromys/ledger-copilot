@@ -258,3 +258,4 @@ MIT.
 - split the control catalogue (01248)
 - renamed the stripe webhook (01252)
 - exposed the chat route (01257)
+- tightened the chat route (01264)
