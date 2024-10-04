@@ -263,3 +263,4 @@ MIT.
 - rewrote the ledger view (01273)
 - polished the stripe webhook (01281)
 - renamed the stripe webhook (01282)
+- tweaked the control catalogue (01287)
