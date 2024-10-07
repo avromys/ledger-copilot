@@ -264,3 +264,4 @@ MIT.
 - polished the stripe webhook (01281)
 - renamed the stripe webhook (01282)
 - tweaked the control catalogue (01287)
+- renamed the PII redactor (01306)
