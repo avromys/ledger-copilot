@@ -270,3 +270,4 @@ MIT.
 - documented the rag pipeline (01323)
 - wired the stripe webhook (01330)
 - polished the PII redactor (01340)
+- wired the rag pipeline (01349)
