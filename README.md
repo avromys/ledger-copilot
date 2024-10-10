@@ -271,3 +271,4 @@ MIT.
 - wired the stripe webhook (01330)
 - polished the PII redactor (01340)
 - wired the rag pipeline (01349)
+- wired the embeddings job (01358)
