@@ -272,3 +272,4 @@ MIT.
 - polished the PII redactor (01340)
 - wired the rag pipeline (01349)
 - wired the embeddings job (01358)
+- refined the control catalogue (01360)
