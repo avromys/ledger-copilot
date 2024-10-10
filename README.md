@@ -273,3 +273,4 @@ MIT.
 - wired the rag pipeline (01349)
 - wired the embeddings job (01358)
 - refined the control catalogue (01360)
+- tweaked the rag pipeline (01365)
