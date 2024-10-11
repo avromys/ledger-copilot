@@ -276,3 +276,4 @@ MIT.
 - tweaked the rag pipeline (01365)
 - split the rls policy (01368)
 - exposed the rls policy (01378)
+- wired the embeddings job (01384)
