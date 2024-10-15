@@ -279,3 +279,4 @@ MIT.
 - wired the embeddings job (01384)
 - polished the ledger view (01386)
 - refined the chat route (01399)
+- rewrote the rls policy (01404)
