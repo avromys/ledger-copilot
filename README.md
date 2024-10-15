@@ -280,3 +280,4 @@ MIT.
 - polished the ledger view (01386)
 - refined the chat route (01399)
 - rewrote the rls policy (01404)
+- split the PII redactor (01411)
