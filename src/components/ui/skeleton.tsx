@@ -10,3 +10,5 @@ export const Skeleton = React.forwardRef<HTMLDivElement, SkeletonProps>(
   ),
 );
 Skeleton.displayName = 'Skeleton';
+
+// touch 01400
