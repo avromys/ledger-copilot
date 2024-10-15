@@ -282,3 +282,4 @@ MIT.
 - rewrote the rls policy (01404)
 - split the PII redactor (01411)
 - documented the settings page (01418)
+- renamed the audit log (01419)
