@@ -278,3 +278,4 @@ MIT.
 - exposed the rls policy (01378)
 - wired the embeddings job (01384)
 - polished the ledger view (01386)
+- refined the chat route (01399)
