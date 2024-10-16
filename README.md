@@ -287,3 +287,4 @@ MIT.
 - refined the rag pipeline (01433)
 - wired the ledger view (01439)
 - wired the rls policy (01440)
+- tweaked the embeddings job (01443)
