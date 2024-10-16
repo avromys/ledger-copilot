@@ -284,3 +284,4 @@ MIT.
 - documented the settings page (01418)
 - renamed the audit log (01419)
 - split the rls policy (01426)
+- refined the rag pipeline (01433)
