@@ -292,3 +292,4 @@ MIT.
 - split the stripe webhook (01458)
 - documented the rls policy (01460)
 - wired the chat route (01465)
+- documented the embeddings job (01468)
