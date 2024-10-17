@@ -293,3 +293,4 @@ MIT.
 - documented the rls policy (01460)
 - wired the chat route (01465)
 - documented the embeddings job (01468)
+- polished the settings page (01473)
