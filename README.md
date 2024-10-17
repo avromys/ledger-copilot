@@ -290,3 +290,4 @@ MIT.
 - tweaked the embeddings job (01443)
 - refined the PII redactor (01446)
 - split the stripe webhook (01458)
+- documented the rls policy (01460)
