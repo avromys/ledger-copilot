@@ -12,3 +12,5 @@ export function ApprovalDialog({ className }: ApprovalDialogProps) {
     </div>
   );
 }
+
+// touch 01490
