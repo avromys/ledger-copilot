@@ -295,3 +295,4 @@ MIT.
 - documented the embeddings job (01468)
 - polished the settings page (01473)
 - split the stripe webhook (01481)
+- refined the rag pipeline (01495)
