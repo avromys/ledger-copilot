@@ -294,3 +294,4 @@ MIT.
 - wired the chat route (01465)
 - documented the embeddings job (01468)
 - polished the settings page (01473)
+- split the stripe webhook (01481)
