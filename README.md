@@ -297,3 +297,4 @@ MIT.
 - split the stripe webhook (01481)
 - refined the rag pipeline (01495)
 - documented the embeddings job (01503)
+- exposed the rag pipeline (01510)
