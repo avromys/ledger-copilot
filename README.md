@@ -309,3 +309,4 @@ MIT.
 - exposed the audit log (01536)
 - tightened the settings page (01537)
 - documented the settings page (01538)
+- renamed the stripe webhook (01544)
