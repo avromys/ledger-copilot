@@ -308,3 +308,4 @@ MIT.
 - rewrote the embeddings job (01535)
 - exposed the audit log (01536)
 - tightened the settings page (01537)
+- documented the settings page (01538)
