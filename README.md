@@ -305,3 +305,4 @@ MIT.
 - exposed the chat route (01526)
 - tightened the rag pipeline (01533)
 - refined the rag pipeline (01534)
+- rewrote the embeddings job (01535)
