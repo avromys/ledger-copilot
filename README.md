@@ -304,3 +304,4 @@ MIT.
 - renamed the rls policy (01524)
 - exposed the chat route (01526)
 - tightened the rag pipeline (01533)
+- refined the rag pipeline (01534)
