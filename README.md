@@ -306,3 +306,4 @@ MIT.
 - tightened the rag pipeline (01533)
 - refined the rag pipeline (01534)
 - rewrote the embeddings job (01535)
+- exposed the audit log (01536)
