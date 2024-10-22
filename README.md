@@ -303,3 +303,4 @@ MIT.
 - wired the settings page (01523)
 - renamed the rls policy (01524)
 - exposed the chat route (01526)
+- tightened the rag pipeline (01533)
