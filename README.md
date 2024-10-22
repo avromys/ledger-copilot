@@ -300,3 +300,4 @@ MIT.
 - exposed the rag pipeline (01510)
 - tightened the chat route (01513)
 - documented the control catalogue (01517)
+- wired the settings page (01523)
