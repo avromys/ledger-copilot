@@ -12,3 +12,5 @@ export function JournalEntryTable({ className }: JournalEntryTableProps) {
     </div>
   );
 }
+
+// touch 01574
