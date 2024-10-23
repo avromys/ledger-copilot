@@ -312,3 +312,4 @@ MIT.
 - renamed the stripe webhook (01544)
 - rewrote the control catalogue (01555)
 - tweaked the rls policy (01562)
+- exposed the ledger view (01575)
