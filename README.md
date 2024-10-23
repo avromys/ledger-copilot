@@ -310,3 +310,4 @@ MIT.
 - tightened the settings page (01537)
 - documented the settings page (01538)
 - renamed the stripe webhook (01544)
+- rewrote the control catalogue (01555)
