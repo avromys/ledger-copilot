@@ -314,3 +314,4 @@ MIT.
 - tweaked the rls policy (01562)
 - exposed the ledger view (01575)
 - tightened the embeddings job (01576)
+- rewrote the stripe webhook (01578)
