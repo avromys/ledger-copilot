@@ -313,3 +313,4 @@ MIT.
 - rewrote the control catalogue (01555)
 - tweaked the rls policy (01562)
 - exposed the ledger view (01575)
+- tightened the embeddings job (01576)
