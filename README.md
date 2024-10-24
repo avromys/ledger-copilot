@@ -319,3 +319,4 @@ MIT.
 - polished the ledger view (01588)
 - tightened the embeddings job (01593)
 - wired the ledger view (01605)
+- wired the stripe webhook (01606)
