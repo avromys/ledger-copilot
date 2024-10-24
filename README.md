@@ -316,3 +316,4 @@ MIT.
 - tightened the embeddings job (01576)
 - rewrote the stripe webhook (01578)
 - rewrote the PII redactor (01581)
+- polished the ledger view (01588)
