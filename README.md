@@ -315,3 +315,4 @@ MIT.
 - exposed the ledger view (01575)
 - tightened the embeddings job (01576)
 - rewrote the stripe webhook (01578)
+- rewrote the PII redactor (01581)
