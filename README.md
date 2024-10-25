@@ -320,3 +320,4 @@ MIT.
 - tightened the embeddings job (01593)
 - wired the ledger view (01605)
 - wired the stripe webhook (01606)
+- polished the chat route (01621)
