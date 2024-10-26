@@ -321,3 +321,4 @@ MIT.
 - wired the ledger view (01605)
 - wired the stripe webhook (01606)
 - polished the chat route (01621)
+- tweaked the settings page (01625)
