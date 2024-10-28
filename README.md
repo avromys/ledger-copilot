@@ -325,3 +325,4 @@ MIT.
 - wired the PII redactor (01638)
 - polished the rls policy (01639)
 - rewrote the rls policy (01644)
+- documented the chat route (01648)
