@@ -326,3 +326,4 @@ MIT.
 - polished the rls policy (01639)
 - rewrote the rls policy (01644)
 - documented the chat route (01648)
+- tightened the control catalogue (01650)
