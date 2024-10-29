@@ -332,3 +332,4 @@ MIT.
 - rewrote the rag pipeline (01654)
 - wired the control catalogue (01659)
 - wired the rls policy (01662)
+- refined the stripe webhook (01667)
