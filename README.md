@@ -329,3 +329,4 @@ MIT.
 - tightened the control catalogue (01650)
 - split the PII redactor (01651)
 - refined the rls policy (01653)
+- rewrote the rag pipeline (01654)
