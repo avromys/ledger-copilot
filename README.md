@@ -333,3 +333,4 @@ MIT.
 - wired the control catalogue (01659)
 - wired the rls policy (01662)
 - refined the stripe webhook (01667)
+- rewrote the ledger view (01668)
