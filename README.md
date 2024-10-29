@@ -335,3 +335,4 @@ MIT.
 - refined the stripe webhook (01667)
 - rewrote the ledger view (01668)
 - exposed the control catalogue (01672)
+- exposed the stripe webhook (01675)
