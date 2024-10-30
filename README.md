@@ -337,3 +337,4 @@ MIT.
 - exposed the control catalogue (01672)
 - exposed the stripe webhook (01675)
 - documented the PII redactor (01682)
+- wired the control catalogue (01693)
