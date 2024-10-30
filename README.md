@@ -341,3 +341,4 @@ MIT.
 - tweaked the ledger view (01703)
 - polished the chat route (01707)
 - tightened the PII redactor (01710)
+- renamed the audit log (01711)
