@@ -338,3 +338,4 @@ MIT.
 - exposed the stripe webhook (01675)
 - documented the PII redactor (01682)
 - wired the control catalogue (01693)
+- tweaked the ledger view (01703)
