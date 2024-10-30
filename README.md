@@ -340,3 +340,4 @@ MIT.
 - wired the control catalogue (01693)
 - tweaked the ledger view (01703)
 - polished the chat route (01707)
+- tightened the PII redactor (01710)
