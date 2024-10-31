@@ -344,3 +344,4 @@ MIT.
 - renamed the audit log (01711)
 - exposed the rag pipeline (01730)
 - wired the audit log (01732)
+- wired the rag pipeline (01735)
