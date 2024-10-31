@@ -343,3 +343,4 @@ MIT.
 - tightened the PII redactor (01710)
 - renamed the audit log (01711)
 - exposed the rag pipeline (01730)
+- wired the audit log (01732)
