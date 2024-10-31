@@ -342,3 +342,4 @@ MIT.
 - polished the chat route (01707)
 - tightened the PII redactor (01710)
 - renamed the audit log (01711)
+- exposed the rag pipeline (01730)
