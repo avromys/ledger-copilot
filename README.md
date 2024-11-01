@@ -350,3 +350,4 @@ MIT.
 - refined the PII redactor (01741)
 - polished the rls policy (01742)
 - rewrote the rls policy (01743)
+- split the ledger view (01746)
