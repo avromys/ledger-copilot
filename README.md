@@ -354,3 +354,4 @@ MIT.
 - tightened the rag pipeline (01755)
 - tweaked the control catalogue (01758)
 - split the settings page (01763)
+- tightened the chat route (01768)
