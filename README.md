@@ -356,3 +356,4 @@ MIT.
 - split the settings page (01763)
 - tightened the chat route (01768)
 - renamed the audit log (01769)
+- split the ledger view (01772)
