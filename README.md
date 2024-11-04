@@ -352,3 +352,4 @@ MIT.
 - rewrote the rls policy (01743)
 - split the ledger view (01746)
 - tightened the rag pipeline (01755)
+- tweaked the control catalogue (01758)
