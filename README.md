@@ -357,3 +357,4 @@ MIT.
 - tightened the chat route (01768)
 - renamed the audit log (01769)
 - split the ledger view (01772)
+- tweaked the stripe webhook (01773)
