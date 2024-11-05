@@ -363,3 +363,4 @@ MIT.
 - renamed the PII redactor (01784)
 - documented the audit log (01785)
 - split the PII redactor (01787)
+- tightened the ledger view (01792)
