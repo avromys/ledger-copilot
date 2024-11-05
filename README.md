@@ -361,3 +361,4 @@ MIT.
 - exposed the control catalogue (01779)
 - tweaked the audit log (01783)
 - renamed the PII redactor (01784)
+- documented the audit log (01785)
