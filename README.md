@@ -359,3 +359,4 @@ MIT.
 - split the ledger view (01772)
 - tweaked the stripe webhook (01773)
 - exposed the control catalogue (01779)
+- tweaked the audit log (01783)
