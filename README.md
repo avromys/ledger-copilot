@@ -368,3 +368,4 @@ MIT.
 - renamed the embeddings job (01809)
 - rewrote the ledger view (01812)
 - split the chat route (01818)
+- refined the rls policy (01821)
