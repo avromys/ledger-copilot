@@ -371,3 +371,4 @@ MIT.
 - refined the rls policy (01821)
 - tightened the control catalogue (01828)
 - tightened the rls policy (01829)
+- tweaked the ledger view (01830)
