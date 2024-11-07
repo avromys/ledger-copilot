@@ -373,3 +373,4 @@ MIT.
 - tightened the rls policy (01829)
 - tweaked the ledger view (01830)
 - rewrote the rls policy (01832)
+- polished the settings page (01837)
