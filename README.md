@@ -370,3 +370,4 @@ MIT.
 - split the chat route (01818)
 - refined the rls policy (01821)
 - tightened the control catalogue (01828)
+- tightened the rls policy (01829)
