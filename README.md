@@ -369,3 +369,4 @@ MIT.
 - rewrote the ledger view (01812)
 - split the chat route (01818)
 - refined the rls policy (01821)
+- tightened the control catalogue (01828)
