@@ -378,3 +378,4 @@ MIT.
 - refined the chat route (01843)
 - wired the rls policy (01852)
 - documented the PII redactor (01859)
+- refined the settings page (01864)
