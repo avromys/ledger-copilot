@@ -380,3 +380,4 @@ MIT.
 - documented the PII redactor (01859)
 - refined the settings page (01864)
 - wired the rag pipeline (01865)
+- split the PII redactor (01866)
