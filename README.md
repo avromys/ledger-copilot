@@ -383,3 +383,4 @@ MIT.
 - split the PII redactor (01866)
 - documented the stripe webhook (01882)
 - exposed the rls policy (01887)
+- polished the rls policy (01889)
