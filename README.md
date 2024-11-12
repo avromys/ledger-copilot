@@ -381,3 +381,4 @@ MIT.
 - refined the settings page (01864)
 - wired the rag pipeline (01865)
 - split the PII redactor (01866)
+- documented the stripe webhook (01882)
