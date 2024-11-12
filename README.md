@@ -382,3 +382,4 @@ MIT.
 - wired the rag pipeline (01865)
 - split the PII redactor (01866)
 - documented the stripe webhook (01882)
+- exposed the rls policy (01887)
