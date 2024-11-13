@@ -385,3 +385,4 @@ MIT.
 - exposed the rls policy (01887)
 - polished the rls policy (01889)
 - refined the stripe webhook (01896)
+- tweaked the control catalogue (01904)
