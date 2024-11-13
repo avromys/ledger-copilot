@@ -386,3 +386,4 @@ MIT.
 - polished the rls policy (01889)
 - refined the stripe webhook (01896)
 - tweaked the control catalogue (01904)
+- documented the rag pipeline (01912)
