@@ -384,3 +384,4 @@ MIT.
 - documented the stripe webhook (01882)
 - exposed the rls policy (01887)
 - polished the rls policy (01889)
+- refined the stripe webhook (01896)
