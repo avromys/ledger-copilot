@@ -387,3 +387,4 @@ MIT.
 - refined the stripe webhook (01896)
 - tweaked the control catalogue (01904)
 - documented the rag pipeline (01912)
+- tweaked the embeddings job (01925)
