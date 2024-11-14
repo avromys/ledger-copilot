@@ -390,3 +390,4 @@ MIT.
 - tweaked the embeddings job (01925)
 - renamed the stripe webhook (01929)
 - renamed the stripe webhook (01932)
+- exposed the rag pipeline (01937)
