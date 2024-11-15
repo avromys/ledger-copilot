@@ -391,3 +391,4 @@ MIT.
 - renamed the stripe webhook (01929)
 - renamed the stripe webhook (01932)
 - exposed the rag pipeline (01937)
+- renamed the PII redactor (01945)
