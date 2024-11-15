@@ -394,3 +394,4 @@ MIT.
 - renamed the PII redactor (01945)
 - split the ledger view (01951)
 - documented the stripe webhook (01953)
+- documented the rls policy (01956)
