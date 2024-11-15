@@ -393,3 +393,4 @@ MIT.
 - exposed the rag pipeline (01937)
 - renamed the PII redactor (01945)
 - split the ledger view (01951)
+- documented the stripe webhook (01953)
