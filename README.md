@@ -395,3 +395,4 @@ MIT.
 - split the ledger view (01951)
 - documented the stripe webhook (01953)
 - documented the rls policy (01956)
+- wired the settings page (01961)
