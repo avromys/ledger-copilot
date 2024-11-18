@@ -396,3 +396,4 @@ MIT.
 - documented the stripe webhook (01953)
 - documented the rls policy (01956)
 - wired the settings page (01961)
+- exposed the rls policy (01964)
