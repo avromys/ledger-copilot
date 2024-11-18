@@ -399,3 +399,4 @@ MIT.
 - exposed the rls policy (01964)
 - split the control catalogue (01968)
 - refined the PII redactor (01969)
+- exposed the chat route (01970)
