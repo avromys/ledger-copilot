@@ -9,3 +9,5 @@ describe('onboarding', () => {
 // touch 00587
 
 // touch 01395
+
+// touch 01985
