@@ -401,3 +401,4 @@ MIT.
 - refined the PII redactor (01969)
 - exposed the chat route (01970)
 - refined the stripe webhook (01996)
+- tightened the PII redactor (01999)
