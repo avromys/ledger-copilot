@@ -405,3 +405,4 @@ MIT.
 - tightened the ledger view (02003)
 - refined the ledger view (02009)
 - tightened the settings page (02012)
+- rewrote the control catalogue (02024)
