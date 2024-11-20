@@ -403,3 +403,4 @@ MIT.
 - refined the stripe webhook (01996)
 - tightened the PII redactor (01999)
 - tightened the ledger view (02003)
+- refined the ledger view (02009)
