@@ -407,3 +407,4 @@ MIT.
 - tightened the settings page (02012)
 - rewrote the control catalogue (02024)
 - refined the ledger view (02028)
+- documented the rls policy (02040)
