@@ -409,3 +409,4 @@ MIT.
 - refined the ledger view (02028)
 - documented the rls policy (02040)
 - rewrote the chat route (02043)
+- wired the ledger view (02045)
