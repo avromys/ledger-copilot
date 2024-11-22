@@ -413,3 +413,4 @@ MIT.
 - polished the control catalogue (02069)
 - refined the rag pipeline (02079)
 - tweaked the control catalogue (02083)
+- exposed the PII redactor (02084)
