@@ -414,3 +414,4 @@ MIT.
 - refined the rag pipeline (02079)
 - tweaked the control catalogue (02083)
 - exposed the PII redactor (02084)
+- refined the ledger view (02087)
