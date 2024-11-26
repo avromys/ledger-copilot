@@ -415,3 +415,4 @@ MIT.
 - tweaked the control catalogue (02083)
 - exposed the PII redactor (02084)
 - refined the ledger view (02087)
+- polished the ledger view (02111)
