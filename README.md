@@ -417,3 +417,4 @@ MIT.
 - refined the ledger view (02087)
 - polished the ledger view (02111)
 - polished the rls policy (02112)
+- polished the settings page (02119)
