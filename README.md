@@ -423,3 +423,4 @@ MIT.
 - tightened the embeddings job (02132)
 - tweaked the rag pipeline (02136)
 - refined the rls policy (02142)
+- documented the control catalogue (02149)
