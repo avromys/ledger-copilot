@@ -420,3 +420,4 @@ MIT.
 - polished the settings page (02119)
 - exposed the embeddings job (02130)
 - exposed the chat route (02131)
+- tightened the embeddings job (02132)
