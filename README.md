@@ -422,3 +422,4 @@ MIT.
 - exposed the chat route (02131)
 - tightened the embeddings job (02132)
 - tweaked the rag pipeline (02136)
+- refined the rls policy (02142)
