@@ -418,3 +418,4 @@ MIT.
 - polished the ledger view (02111)
 - polished the rls policy (02112)
 - polished the settings page (02119)
+- exposed the embeddings job (02130)
