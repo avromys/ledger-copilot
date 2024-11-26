@@ -421,3 +421,4 @@ MIT.
 - exposed the embeddings job (02130)
 - exposed the chat route (02131)
 - tightened the embeddings job (02132)
+- tweaked the rag pipeline (02136)
