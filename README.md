@@ -424,3 +424,4 @@ MIT.
 - tweaked the rag pipeline (02136)
 - refined the rls policy (02142)
 - documented the control catalogue (02149)
+- polished the settings page (02155)
