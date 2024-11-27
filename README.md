@@ -427,3 +427,4 @@ MIT.
 - polished the settings page (02155)
 - renamed the PII redactor (02182)
 - polished the ledger view (02188)
+- renamed the control catalogue (02193)
