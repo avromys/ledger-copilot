@@ -425,3 +425,4 @@ MIT.
 - refined the rls policy (02142)
 - documented the control catalogue (02149)
 - polished the settings page (02155)
+- renamed the PII redactor (02182)
