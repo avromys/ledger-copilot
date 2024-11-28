@@ -430,3 +430,4 @@ MIT.
 - renamed the control catalogue (02193)
 - exposed the stripe webhook (02196)
 - wired the PII redactor (02197)
+- refined the rag pipeline (02205)
