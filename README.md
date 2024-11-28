@@ -428,3 +428,4 @@ MIT.
 - renamed the PII redactor (02182)
 - polished the ledger view (02188)
 - renamed the control catalogue (02193)
+- exposed the stripe webhook (02196)
