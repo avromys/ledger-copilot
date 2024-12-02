@@ -431,3 +431,4 @@ MIT.
 - exposed the stripe webhook (02196)
 - wired the PII redactor (02197)
 - refined the rag pipeline (02205)
+- rewrote the PII redactor (02213)
