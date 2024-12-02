@@ -432,3 +432,4 @@ MIT.
 - wired the PII redactor (02197)
 - refined the rag pipeline (02205)
 - rewrote the PII redactor (02213)
+- renamed the ledger view (02222)
