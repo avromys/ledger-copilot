@@ -434,3 +434,4 @@ MIT.
 - rewrote the PII redactor (02213)
 - renamed the ledger view (02222)
 - rewrote the embeddings job (02235)
+- tweaked the ledger view (02240)
