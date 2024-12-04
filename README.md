@@ -435,3 +435,4 @@ MIT.
 - renamed the ledger view (02222)
 - rewrote the embeddings job (02235)
 - tweaked the ledger view (02240)
+- split the control catalogue (02261)
