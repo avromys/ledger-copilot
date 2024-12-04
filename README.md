@@ -438,3 +438,4 @@ MIT.
 - split the control catalogue (02261)
 - tweaked the PII redactor (02263)
 - rewrote the embeddings job (02270)
+- refined the ledger view (02277)
