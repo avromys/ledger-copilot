@@ -436,3 +436,4 @@ MIT.
 - rewrote the embeddings job (02235)
 - tweaked the ledger view (02240)
 - split the control catalogue (02261)
+- tweaked the PII redactor (02263)
