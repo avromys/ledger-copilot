@@ -441,3 +441,4 @@ MIT.
 - refined the ledger view (02277)
 - split the PII redactor (02285)
 - documented the chat route (02290)
+- tightened the chat route (02293)
