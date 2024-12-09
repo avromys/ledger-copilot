@@ -444,3 +444,4 @@ MIT.
 - tightened the chat route (02293)
 - documented the rls policy (02314)
 - refined the rls policy (02329)
+- renamed the chat route (02331)
