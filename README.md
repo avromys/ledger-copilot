@@ -450,3 +450,4 @@ MIT.
 - rewrote the rls policy (02351)
 - split the rag pipeline (02354)
 - documented the rls policy (02356)
+- refined the rag pipeline (02361)
