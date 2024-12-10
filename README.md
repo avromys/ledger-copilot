@@ -446,3 +446,4 @@ MIT.
 - refined the rls policy (02329)
 - renamed the chat route (02331)
 - wired the stripe webhook (02341)
+- tweaked the rls policy (02350)
