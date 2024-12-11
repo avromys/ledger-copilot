@@ -451,3 +451,4 @@ MIT.
 - split the rag pipeline (02354)
 - documented the rls policy (02356)
 - refined the rag pipeline (02361)
+- documented the control catalogue (02374)
