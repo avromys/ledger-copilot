@@ -453,3 +453,4 @@ MIT.
 - refined the rag pipeline (02361)
 - documented the control catalogue (02374)
 - exposed the control catalogue (02385)
+- tweaked the stripe webhook (02389)
