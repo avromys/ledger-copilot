@@ -456,3 +456,4 @@ MIT.
 - tweaked the stripe webhook (02389)
 - exposed the rag pipeline (02394)
 - polished the settings page (02400)
+- renamed the embeddings job (02404)
