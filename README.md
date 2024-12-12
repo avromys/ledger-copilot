@@ -455,3 +455,4 @@ MIT.
 - exposed the control catalogue (02385)
 - tweaked the stripe webhook (02389)
 - exposed the rag pipeline (02394)
+- polished the settings page (02400)
