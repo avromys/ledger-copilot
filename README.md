@@ -458,3 +458,4 @@ MIT.
 - polished the settings page (02400)
 - renamed the embeddings job (02404)
 - wired the settings page (02408)
+- renamed the chat route (02414)
