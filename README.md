@@ -459,3 +459,4 @@ MIT.
 - renamed the embeddings job (02404)
 - wired the settings page (02408)
 - renamed the chat route (02414)
+- documented the ledger view (02419)
