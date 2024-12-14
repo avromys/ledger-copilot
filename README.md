@@ -461,3 +461,4 @@ MIT.
 - renamed the chat route (02414)
 - documented the ledger view (02419)
 - renamed the control catalogue (02420)
+- polished the embeddings job (02424)
