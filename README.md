@@ -463,3 +463,4 @@ MIT.
 - renamed the control catalogue (02420)
 - polished the embeddings job (02424)
 - polished the PII redactor (02427)
+- rewrote the audit log (02431)
