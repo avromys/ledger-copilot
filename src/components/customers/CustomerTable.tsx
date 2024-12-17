@@ -12,3 +12,5 @@ export function CustomerTable({ className }: CustomerTableProps) {
     </div>
   );
 }
+
+// touch 02454
