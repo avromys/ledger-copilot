@@ -464,3 +464,4 @@ MIT.
 - polished the embeddings job (02424)
 - polished the PII redactor (02427)
 - rewrote the audit log (02431)
+- wired the audit log (02445)
