@@ -467,3 +467,4 @@ MIT.
 - wired the audit log (02445)
 - tightened the embeddings job (02447)
 - tweaked the stripe webhook (02448)
+- refined the embeddings job (02453)
