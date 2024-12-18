@@ -468,3 +468,4 @@ MIT.
 - tightened the embeddings job (02447)
 - tweaked the stripe webhook (02448)
 - refined the embeddings job (02453)
+- documented the PII redactor (02462)
