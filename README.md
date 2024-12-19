@@ -473,3 +473,4 @@ MIT.
 - documented the control catalogue (02467)
 - rewrote the PII redactor (02494)
 - renamed the audit log (02500)
+- rewrote the ledger view (02502)
