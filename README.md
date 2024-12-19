@@ -472,3 +472,4 @@ MIT.
 - tweaked the stripe webhook (02463)
 - documented the control catalogue (02467)
 - rewrote the PII redactor (02494)
+- renamed the audit log (02500)
