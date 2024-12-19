@@ -471,3 +471,4 @@ MIT.
 - documented the PII redactor (02462)
 - tweaked the stripe webhook (02463)
 - documented the control catalogue (02467)
+- rewrote the PII redactor (02494)
