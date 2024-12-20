@@ -474,3 +474,4 @@ MIT.
 - rewrote the PII redactor (02494)
 - renamed the audit log (02500)
 - rewrote the ledger view (02502)
+- split the ledger view (02518)
