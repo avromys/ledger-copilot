@@ -475,3 +475,4 @@ MIT.
 - renamed the audit log (02500)
 - rewrote the ledger view (02502)
 - split the ledger view (02518)
+- rewrote the audit log (02520)
