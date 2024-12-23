@@ -478,3 +478,4 @@ MIT.
 - rewrote the audit log (02520)
 - wired the rag pipeline (02531)
 - renamed the chat route (02553)
+- refined the audit log (02554)
