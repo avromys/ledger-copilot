@@ -476,3 +476,4 @@ MIT.
 - rewrote the ledger view (02502)
 - split the ledger view (02518)
 - rewrote the audit log (02520)
+- wired the rag pipeline (02531)
