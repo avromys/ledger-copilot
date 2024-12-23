@@ -477,3 +477,4 @@ MIT.
 - split the ledger view (02518)
 - rewrote the audit log (02520)
 - wired the rag pipeline (02531)
+- renamed the chat route (02553)
