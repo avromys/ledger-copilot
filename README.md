@@ -481,3 +481,4 @@ MIT.
 - refined the audit log (02554)
 - renamed the ledger view (02555)
 - polished the rls policy (02574)
+- documented the PII redactor (02582)
