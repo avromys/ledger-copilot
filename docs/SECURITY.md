@@ -7,3 +7,5 @@
   CC7.2 collector.
 - Claude prompts and completions are redacted of common PII patterns before
   being persisted.
+
+<!-- touch 02584 -->
