@@ -41,3 +41,5 @@ function takeTokens(text: string, tokens: number): string {
   const m = slice.match(/[.!?\n]\s+(.*)$/);
   return m ? m[1] : slice;
 }
+
+// touch 02612
