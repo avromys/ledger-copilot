@@ -489,3 +489,4 @@ MIT.
 - documented the control catalogue (02599)
 - refined the settings page (02603)
 - refined the PII redactor (02613)
+- refined the rls policy (02615)
