@@ -487,3 +487,4 @@ MIT.
 - tightened the rls policy (02589)
 - refined the rls policy (02596)
 - documented the control catalogue (02599)
+- refined the settings page (02603)
