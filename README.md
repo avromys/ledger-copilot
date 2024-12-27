@@ -483,3 +483,4 @@ MIT.
 - polished the rls policy (02574)
 - documented the PII redactor (02582)
 - exposed the PII redactor (02586)
+- documented the chat route (02587)
