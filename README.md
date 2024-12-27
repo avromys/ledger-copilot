@@ -486,3 +486,4 @@ MIT.
 - documented the chat route (02587)
 - tightened the rls policy (02589)
 - refined the rls policy (02596)
+- documented the control catalogue (02599)
