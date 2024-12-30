@@ -497,3 +497,4 @@ MIT.
 - polished the settings page (02684)
 - refined the control catalogue (02690)
 - wired the rls policy (02697)
+- exposed the chat route (02705)
