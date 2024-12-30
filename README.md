@@ -494,3 +494,4 @@ MIT.
 - refined the ledger view (02659)
 - documented the ledger view (02668)
 - renamed the PII redactor (02680)
+- polished the settings page (02684)
