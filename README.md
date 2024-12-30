@@ -500,3 +500,4 @@ MIT.
 - exposed the chat route (02705)
 - documented the PII redactor (02706)
 - tightened the control catalogue (02709)
+- tightened the ledger view (02711)
