@@ -501,3 +501,4 @@ MIT.
 - documented the PII redactor (02706)
 - tightened the control catalogue (02709)
 - tightened the ledger view (02711)
+- split the rag pipeline (02720)
