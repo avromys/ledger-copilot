@@ -498,3 +498,4 @@ MIT.
 - refined the control catalogue (02690)
 - wired the rls policy (02697)
 - exposed the chat route (02705)
+- documented the PII redactor (02706)
