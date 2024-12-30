@@ -492,3 +492,4 @@ MIT.
 - refined the rls policy (02615)
 - tweaked the PII redactor (02633)
 - refined the ledger view (02659)
+- documented the ledger view (02668)
