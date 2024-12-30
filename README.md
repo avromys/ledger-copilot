@@ -496,3 +496,4 @@ MIT.
 - renamed the PII redactor (02680)
 - polished the settings page (02684)
 - refined the control catalogue (02690)
+- wired the rls policy (02697)
