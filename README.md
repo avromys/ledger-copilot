@@ -493,3 +493,4 @@ MIT.
 - tweaked the PII redactor (02633)
 - refined the ledger view (02659)
 - documented the ledger view (02668)
+- renamed the PII redactor (02680)
