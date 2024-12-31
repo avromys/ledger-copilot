@@ -503,3 +503,4 @@ MIT.
 - tightened the ledger view (02711)
 - split the rag pipeline (02720)
 - tightened the chat route (02725)
+- renamed the chat route (02730)
