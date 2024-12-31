@@ -505,3 +505,4 @@ MIT.
 - tightened the chat route (02725)
 - renamed the chat route (02730)
 - renamed the settings page (02739)
+- exposed the stripe webhook (02741)
